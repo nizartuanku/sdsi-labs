@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="SD05 · Choosing VPN and Tunneling: SD-WAN, IPsec, MPLS, GRE, DMVPN, Cloud Tunnels">
+  <rect width="900" height="420" fill="#0f172a"/>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#e2e8f0}
+    .t{font-size:17px;font-weight:700}
+    .s{font-size:13px;fill:#94a3b8}
+    .b{fill:#1e293b;stroke:#38bdf8;stroke-width:2}
+    .c{fill:#1e293b;stroke:#2dd4bf;stroke-width:2}
+    .l{stroke:#64748b;stroke-width:2;fill:none}
+    .d{stroke:#2dd4bf;stroke-width:2;fill:none;stroke-dasharray:6 5}
+  </style>
+  <text x="30" y="40" class="t">SD05 · Choosing VPN and Tunneling: SD-WAN, IPsec, MPLS, GRE, DMVPN, Cloud Tunnels</text>
+  <rect class="b" x="30" y="170" width="220" height="90" rx="10"/>
+  <text x="140" y="213" class="t" text-anchor="middle">Branch routers</text>
+  <text x="140" y="237" class="s" text-anchor="middle">broadband and LTE</text>
+  <path class="l" d="M250 215 H340"/>
+  <rect class="b" x="340" y="170" width="220" height="90" rx="10"/>
+  <text x="450" y="213" class="t" text-anchor="middle">Overlay fabric</text>
+  <text x="450" y="237" class="s" text-anchor="middle">SD-WAN or DMVPN</text>
+  <path class="l" d="M560 215 H610 V105 H650"/>
+  <rect class="b" x="650" y="60" width="220" height="90" rx="10"/>
+  <text x="760" y="103" class="t" text-anchor="middle">Data center hub</text>
+  <text x="760" y="127" class="s" text-anchor="middle">routing and policy</text>
+  <path class="d" d="M450 260 V310"/>
+  <rect class="c" x="340" y="310" width="220" height="80" rx="10"/>
+  <text x="450" y="348" class="t" text-anchor="middle">Cloud gateway</text>
+  <text x="450" y="372" class="s" text-anchor="middle">redundant tunnels</text>
+  <path class="d" d="M560 350 H650"/>
+  <rect class="c" x="650" y="310" width="220" height="80" rx="10"/>
+  <text x="760" y="348" class="t" text-anchor="middle">Security edge</text>
+  <text x="760" y="372" class="s" text-anchor="middle">SaaS breakout</text>
+  <text x="30" y="410" class="s">Design view, not a device configuration. Generic components, no vendor logos.</text>
+</svg>
