@@ -37,6 +37,16 @@ Free design labs for the Cisco 300-745 SDSI exam (Designing Cisco Security Infra
 - Use the checklist to review your design.
 - Read the troubleshooting page to see how similar designs fail in practice.
 
+## Free labs vs Study Pack
+
+| In this repo (free) | In the SDSI Design Study Pack |
+|---|---|
+| Requirements, design view and design steps | Worked answer for every lab, with the reason behind each choice |
+| Checklist to review your own design | Full design scenarios per objective |
+| Troubleshooting page | Self-check questions with explanations |
+
+Study Pack: [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=sdsi-labs)
+
 ## Related free labs
 
 - [fmc-ftd-labs](https://github.com/nizartuanku/fmc-ftd-labs): Cisco Secure Firewall FMC and FTD
