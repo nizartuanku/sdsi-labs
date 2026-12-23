@@ -6,42 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Choose a tunneling design for a 300-branch network from a written requirement list and justify each choice.
+A company with 300 branches needs voice calls to flow directly between branches, over a mix of broadband and LTE links. Branch users also need direct access to SaaS and to workloads in two cloud regions, and every path must be encrypted. Design the tunneling approach and be ready to justify each choice against the requirements.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Spoke-to-spoke voice.
-- Mixed broadband and LTE.
-- Direct SaaS access.
-- Two cloud regions.
-- Encryption on every path.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 1.3 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd05).
 
-## Design steps
-
-1. Turn each requirement into a technical property (multicast, routing, encryption, scale).
-2. Score each option against the properties.
-3. Pick the primary overlay and the fallback.
-4. Design the cloud connection with two tunnels and two devices.
-5. Define local breakout and where SaaS traffic is inspected.
-6. List failure scenarios and how traffic moves in each.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [NIST SP 800-77r1 Guide to IPsec VPNs](https://csrc.nist.gov/pubs/sp/800/77/r1/final)
-- [NIST SP 800-215 Guide to a Secure Enterprise Network Landscape](https://csrc.nist.gov/pubs/sp/800/215/final)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

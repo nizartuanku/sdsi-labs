@@ -1,7 +1,3 @@
-# Checklist · SD05 · Choosing VPN and Tunneling: SD-WAN, IPsec, MPLS, GRE, DMVPN, Cloud Tunnels
+# Verification checklist
 
-- [ ] Spoke-to-spoke path exists for voice.
-- [ ] Every transport path is encrypted.
-- [ ] Cloud connectivity has no single tunnel dependency.
-- [ ] Routing design avoids hub bottlenecks.
-- [ ] SaaS traffic is inspected without hairpinning.
+The verification checklist for this lab is in lesson 1.3 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd05).
