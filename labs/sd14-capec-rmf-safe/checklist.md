@@ -1,7 +1,3 @@
-# Checklist · SD14 · Frameworks in the Design Lifecycle: MITRE CAPEC, NIST SP 800-37, SAFE
+# Verification checklist
 
-- [ ] Impact category is documented.
-- [ ] Each component has attack patterns listed.
-- [ ] Each pattern has a control.
-- [ ] SAFE coverage gaps are listed.
-- [ ] Monitoring plan exists.
+The verification checklist for this lab is in lesson 3.4 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd14).

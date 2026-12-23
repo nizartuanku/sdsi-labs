@@ -1,7 +1,3 @@
-# Checklist · SD03 · Email Threats: Phishing, Ransomware, BEC, Malware, Spoofing
+# Verification checklist
 
-- [ ] Every legitimate sender is aligned before p=reject.
-- [ ] Each threat has a prevent and a detect control.
-- [ ] URL rewriting and attachment sandboxing are on.
-- [ ] BEC has a process control, not only a filter.
-- [ ] User reports feed automated triage.
+The verification checklist for this lab is in lesson 1.1c of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd03).

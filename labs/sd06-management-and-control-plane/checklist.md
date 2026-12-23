@@ -1,7 +1,3 @@
-# Checklist · SD06 · Securing the Management and Control Planes
+# Verification checklist
 
-- [ ] No management service is reachable from user VLANs.
-- [ ] Telnet, HTTP and SNMPv1/v2c are disabled.
-- [ ] Every admin has a personal account with accounting.
-- [ ] CoPP and routing authentication are in place.
-- [ ] Config drift raises an alert.
+The verification checklist for this lab is in lesson 1.4 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd06).

@@ -1,7 +1,3 @@
-# Checklist · SD07 · Firewall Architectures: NGFW, WAF, IPS, Distributed, eBPF, Host-Based
+# Verification checklist
 
-- [ ] Each function is placed where it sees the traffic it must inspect.
-- [ ] East-west policy does not depend on one appliance.
-- [ ] WAF protects the public app.
-- [ ] IPS tuning plan exists before blocking.
-- [ ] Enforcement logs reach the SOC.
+The verification checklist for this lab is in lesson 1.5 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd07).

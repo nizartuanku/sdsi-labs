@@ -1,7 +1,3 @@
-# Checklist · SD12 · Modifying a Design to Mitigate Risk
+# Verification checklist
 
-- [ ] Every risk has an owner.
-- [ ] Each high risk has a response.
-- [ ] Compensating controls are specific.
-- [ ] Residual risk is rated after changes.
-- [ ] Review dates are set.
+The verification checklist for this lab is in lesson 3.2 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd12).

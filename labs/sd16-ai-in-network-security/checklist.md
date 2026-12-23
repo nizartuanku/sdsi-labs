@@ -1,7 +1,3 @@
-# Checklist · SD16 · The Role of AI in Securing Network Infrastructure
+# Verification checklist
 
-- [ ] Each AI use case has a measurable goal.
-- [ ] High-impact actions need approval.
-- [ ] Feedback loop exists.
-- [ ] Adversarial risks are listed.
-- [ ] False positive rate is tracked.
+The verification checklist for this lab is in lesson 4.1 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd16).

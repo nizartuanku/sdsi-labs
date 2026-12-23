@@ -6,42 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Design a pipeline with security gates at each stage and test it against a vulnerable image.
+A team deploys containers and cloud infrastructure from Git through an automated pipeline. Last week an image with a critical vulnerability reached production, and nothing stopped it. Design the security checks for each stage of the pipeline so that it cannot happen again.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Git-based workflow.
-- Container deployment.
-- Infrastructure as code for cloud resources.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 4.3 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd18).
 
-## Design steps
-
-1. Draw pipeline stages.
-2. Place each check at a stage and justify it.
-3. Define block versus warn per check.
-4. Define exception handling.
-5. Add signing and verification.
-6. Simulate a critical CVE and confirm the deploy is blocked.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [NIST SP 800-218 Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
-- [OWASP DevSecOps Guideline](https://owasp.org/www-project-devsecops-guideline/)
-- [SLSA supply-chain levels](https://slsa.dev/)
-- [NIST SP 800-190 Application Container Security Guide](https://csrc.nist.gov/pubs/sp/800/190/final)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

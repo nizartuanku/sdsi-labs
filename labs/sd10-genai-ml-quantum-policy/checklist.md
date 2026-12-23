@@ -1,7 +1,3 @@
-# Checklist · SD10 · Design Policy for GenAI, Machine Learning and Quantum Risk
+# Verification checklist
 
-- [ ] Each AI use case has a data class and a control.
-- [ ] The assistant cannot exceed user permissions.
-- [ ] Data-changing actions need confirmation.
-- [ ] Long-lived data paths are inventoried.
-- [ ] Governance owner is named.
+The verification checklist for this lab is in lesson 2.3 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd10).

@@ -6,41 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Design label-based microsegmentation for a three-tier app in Kubernetes and test it against a compromised pod.
+A three-tier application runs in one Kubernetes namespace with web, API and database pods, and a serverless function that writes to storage. Pod addresses change all the time. One web container has been compromised and is trying to reach the database directly. Design the segmentation that stops it.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Tiers: web, api, db in one namespace.
-- One serverless function writes to storage.
-- CNI that enforces network policy.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 2.2 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd09).
 
-## Design steps
-
-1. List required flows between tiers.
-2. Write default deny for the namespace.
-3. Write allow rules by label for each required flow.
-4. Define egress rules, including DNS.
-5. Set function permissions to one storage resource.
-6. Simulate a compromised web pod and confirm the database connection is denied.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [Kubernetes Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
-- [NIST SP 800-190 Application Container Security Guide](https://csrc.nist.gov/pubs/sp/800/190/final)
-- [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

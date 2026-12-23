@@ -6,42 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Match compliance documents to three business scenarios and derive design requirements.
+Three organizations ask which compliance documents apply to them: an online shop that takes card payments, a hospital in the United States, and a clinic in the EU that takes payments online. Match the documents to each one and turn them into design requirements.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Scenario A: online shop with card payments.
-- Scenario B: US hospital.
-- Scenario C: EU clinic with online payments.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 3.5 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd15).
 
-## Design steps
-
-1. List data types per scenario.
-2. List locations of data subjects and processing.
-3. Match documents and explain why.
-4. Derive design requirements.
-5. Apply scope reduction.
-6. Note overlapping requirements.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [PCI Security Standards Council (PCI DSS)](https://www.pcisecuritystandards.org/)
-- [GDPR Article 32: Security of processing](https://gdpr-info.eu/art-32-gdpr/)
-- [NIST SP 800-66r2 Implementing the HIPAA Security Rule](https://csrc.nist.gov/pubs/sp/800/66/r2/final)
-- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

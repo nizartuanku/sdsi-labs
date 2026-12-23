@@ -1,7 +1,3 @@
-# Checklist · SD08 · Protecting an Application: Decryption, SSL Offload, DLP, Endpoint
+# Verification checklist
 
-- [ ] Every DLP point sees cleartext.
-- [ ] Do-not-decrypt categories are documented.
-- [ ] Traffic is re-encrypted where required.
-- [ ] Card data matches have a defined action.
-- [ ] TLS settings follow current guidance.
+The verification checklist for this lab is in lesson 2.1 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd08).

@@ -1,7 +1,3 @@
-# Checklist · SD02 · Identity: MFA, Passwordless, Continuous Trust, Identity Intelligence
+# Verification checklist
 
-- [ ] Admins and finance use phishing-resistant MFA.
-- [ ] No app with sensitive data accepts SMS codes.
-- [ ] Session signals are defined and each has an action.
-- [ ] Service and admin accounts are inventoried and covered.
-- [ ] Rollout plan includes recovery for lost security keys.
+The verification checklist for this lab is in lesson 1.1b of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd02).

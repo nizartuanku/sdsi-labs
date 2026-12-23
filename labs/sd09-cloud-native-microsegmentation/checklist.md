@@ -1,7 +1,3 @@
-# Checklist · SD09 · Cloud-Native Segmentation: Microservices, Containers, Serverless
+# Verification checklist
 
-- [ ] No rule uses an IP address for a pod.
-- [ ] Default deny exists for ingress and egress.
-- [ ] DNS egress is allowed explicitly.
-- [ ] Function permissions are scoped to one resource.
-- [ ] Compromise test is blocked and logged.
+The verification checklist for this lab is in lesson 2.2 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd09).

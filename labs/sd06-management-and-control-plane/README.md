@@ -6,40 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Write a hardening plan that separates management access and protects the control plane of a core router.
+A core router can be reached over Telnet from the user VLANs. Four engineers share one local admin password, and OSPF runs without authentication. Write a hardening plan that separates management access from user traffic and protects the control plane.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Router reachable today from user VLANs over Telnet.
-- Shared local admin password.
-- OSPF without authentication.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 1.4 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd06).
 
-## Design steps
-
-1. Diagram all paths that reach the router's management services.
-2. Define the management network and the only sources allowed.
-3. Replace insecure protocols with secure ones and list what you disable.
-4. Design AAA with TACACS+ and an emergency local account.
-5. Add CoPP classes and routing authentication.
-6. Define logging, config backup and drift alerting.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [Cisco Guide to Harden Cisco IOS Devices](https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html)
-- [CIS Critical Security Controls](https://www.cisecurity.org/controls)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

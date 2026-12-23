@@ -6,40 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Take one legacy design and modify it for four new requirements: hybrid workers, IoT, SaaS and multi-cloud.
+A company was built around one headquarters firewall, applications in one data center and a VPN for remote users. Now 60 percent of staff work remotely, 5,000 sensors are joining the network, the CRM has moved to SaaS and applications run in two clouds. Modify the architecture so it fits the new situation.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Starting point: HQ firewall, data center apps, VPN for remote users.
-- New: 60 percent remote staff, 5,000 sensors, CRM in SaaS, apps in two clouds.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 1.2 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd04).
 
-## Design steps
-
-1. Draw the current design and the traffic path for each user type.
-2. For each new requirement, write the risk it creates in one sentence.
-3. Choose the architecture change for each risk.
-4. Mark which enforcement point applies each policy.
-5. Show the telemetry each change adds.
-6. List what you remove (for example, broad VPN pools).
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [NIST SP 800-215 Guide to a Secure Enterprise Network Landscape](https://csrc.nist.gov/pubs/sp/800/215/final)
-- [NISTIR 8259A IoT Device Cybersecurity Capability Core Baseline](https://csrc.nist.gov/pubs/ir/8259/a/final)
-- [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

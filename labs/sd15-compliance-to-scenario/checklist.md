@@ -1,7 +1,3 @@
-# Checklist · SD15 · Matching Compliance Documents to Business Scenarios
+# Verification checklist
 
-- [ ] Each scenario lists applicable documents with a reason.
-- [ ] Voluntary and mandatory documents are distinguished.
-- [ ] Scope reduction is applied where possible.
-- [ ] Design requirements are specific.
-- [ ] Overlaps are resolved by the strictest rule.
+The verification checklist for this lab is in lesson 3.5 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd15).

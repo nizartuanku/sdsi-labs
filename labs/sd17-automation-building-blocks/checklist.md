@@ -1,7 +1,3 @@
-# Checklist · SD17 · Automation Building Blocks: APIs, IaC, Scanning, Telemetry, SOAR
+# Verification checklist
 
-- [ ] No manual changes outside version control.
-- [ ] CI checks run on every change.
-- [ ] Rollback is tested.
-- [ ] Image scanning blocks critical findings.
-- [ ] Playbooks have owners.
+The verification checklist for this lab is in lesson 4.2 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd17).

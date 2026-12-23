@@ -6,41 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Write a post-incident design change plan for a ransomware spread scenario.
+Ransomware spread from one laptop to the file servers. Users and servers share a flat network, users are local administrators, and the backups sit in the same domain. Service is restored, but nothing in the design has changed yet. Write the plan that stops the same pattern from returning.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Flat network between users and file servers.
-- Users are local admins.
-- Backups on the same domain.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 3.3 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd13).
 
-## Design steps
-
-1. Build the attack timeline.
-2. Name the root cause and contributing design choices.
-3. List immediate fixes.
-4. List design changes with owners.
-5. Add and test detections.
-6. Update the architecture standard.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [NIST SP 800-61r3 Incident Response Recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
-- [MITRE ATT&CK](https://attack.mitre.org/)
-- [MITRE D3FEND](https://d3fend.mitre.org/)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

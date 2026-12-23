@@ -1,19 +1,3 @@
-# Troubleshooting · SD15 · Matching Compliance Documents to Business Scenarios
+# Troubleshooting
 
-Common problems when this design is built, with the usual cause and fix.
-
-## Audit finds card data in log files.
-
-- **Likely cause:** Applications log full payment details.
-- **Fix:** Mask data in logs and purge old logs.
-
-## PCI scope covers the whole network.
-
-- **Likely cause:** No segmentation of the card environment.
-- **Fix:** Segment and restrict access to card systems.
-
-## Breach notice deadlines are missed.
-
-- **Likely cause:** No incident process tied to compliance.
-- **Fix:** Add notification steps to the response plan.
-
+The troubleshooting table for this lab is in lesson 3.5 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd15).

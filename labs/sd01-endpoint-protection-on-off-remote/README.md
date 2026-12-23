@@ -6,41 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Design the endpoint protection stack for managed laptops that move between office, home and public networks, and prove which controls still work off-network.
+A company issues managed laptops to staff who move between the office, home and public Wi-Fi, and it also works with contractors who use their own laptops. Everyone needs one SaaS application and one private application in the data center. Management wants to know which protection still works when a laptop leaves the corporate network. Design the endpoint protection stack.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Three device locations: corporate LAN, home network, public Wi-Fi.
-- Two device types: managed laptop and contractor personal laptop.
-- One SaaS app and one private data center app.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 1.1a of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd01).
 
-## Design steps
-
-1. List every control that protects a laptop today and mark where it runs: on the device, in the network, or in the cloud.
-2. Strike out every control that stops working on public Wi-Fi. What is left is your off-network protection.
-3. Add the missing endpoint controls (EDR, host firewall, disk encryption, DNS-layer agent) and define the posture checks each one reports.
-4. Decide the access path per app: ZTNA for the private app, identity provider with MFA for SaaS, clientless access for contractors.
-5. Define what happens on posture failure for each app (block, read-only, remediation page).
-6. Map telemetry: which logs leave the device and where the SOC sees them.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
-- [NIST SP 800-215 Guide to a Secure Enterprise Network Landscape](https://csrc.nist.gov/pubs/sp/800/215/final)
-- [CIS Critical Security Controls](https://www.cisecurity.org/controls)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

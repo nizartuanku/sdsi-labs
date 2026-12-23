@@ -1,12 +1,12 @@
 # SDSI 300-745 Design Labs
 
-Free design labs for the Cisco 300-745 SDSI exam (Designing Cisco Security Infrastructure), one per exam topic. Each lab has requirements, a design view, numbered design steps, a checklist and a troubleshooting page.
+Free design lab scenarios for the Cisco 300-745 SDSI exam (Designing Cisco Security Infrastructure), one per exam topic. Each lab gives you a scenario and a topology diagram to design from.
 
 ## Study path
 
 1. Watch the topic in the [SDSI 300-745 video series](https://www.youtube.com/playlist?list=PLKe-C9sJdAAA).
-2. Work through the matching lab below.
-3. For worked answers, design scenarios and self-checks, see the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
+2. Read the matching scenario below and draw your own design.
+3. Compare it with the full lab in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=sdsi-labs): goal, requirements, design steps, checklist and troubleshooting.
 
 ## Labs
 
@@ -33,17 +33,21 @@ Free design labs for the Cisco 300-745 SDSI exam (Designing Cisco Security Infra
 
 ## How to use a lab
 
-- Read the requirements and draw your own design before reading the steps.
-- Use the checklist to review your design.
-- Read the troubleshooting page to see how similar designs fail in practice.
+- Read the scenario and study the topology.
+- Draw your own design and write down why you made each choice.
+- Open the matching lesson in the Study Pack to check your design against the steps and the checklist.
 
 ## Free labs vs Study Pack
 
-| In this repo (free) | In the SDSI Design Study Pack |
-|---|---|
-| Requirements, design view and design steps | Worked answer for every lab, with the reason behind each choice |
-| Checklist to review your own design | Full design scenarios per objective |
-| Troubleshooting page | Self-check questions with explanations |
+| | This repo (free) | SDSI Design Study Pack |
+|---|---|---|
+| Lab scenario and topology diagram | Yes | Yes |
+| Lab goal and requirements | No | Yes |
+| Design steps and deliverables | No | Yes |
+| Verification checklist | No | Yes |
+| Troubleshooting: symptom, likely cause, fix | No | Yes |
+| Decision rules, worked design scenarios and exam traps | No | Yes |
+| Self-check questions with answers | No | Yes |
 
 Study Pack: [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=readme&utm_campaign=sdsi-labs)
 

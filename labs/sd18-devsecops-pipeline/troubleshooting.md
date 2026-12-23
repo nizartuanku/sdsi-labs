@@ -1,19 +1,3 @@
-# Troubleshooting · SD18 · DevSecOps: The Next Step in a Secure Pipeline
+# Troubleshooting
 
-Common problems when this design is built, with the usual cause and fix.
-
-## Developers bypass the pipeline.
-
-- **Likely cause:** Manual deploy path still exists.
-- **Fix:** Remove direct deploy rights and require pipeline deploys.
-
-## Scanner blocks every build.
-
-- **Likely cause:** Old unfixable findings counted as new.
-- **Fix:** Baseline existing findings and block new critical ones.
-
-## Unsigned image runs in production.
-
-- **Likely cause:** Verification not enforced at the cluster.
-- **Fix:** Enforce admission policy that requires valid signatures.
-
+The troubleshooting table for this lab is in lesson 4.3 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd18).

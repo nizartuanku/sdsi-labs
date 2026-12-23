@@ -1,19 +1,3 @@
-# Troubleshooting · SD17 · Automation Building Blocks: APIs, IaC, Scanning, Telemetry, SOAR
+# Troubleshooting
 
-Common problems when this design is built, with the usual cause and fix.
-
-## Manual changes overwritten by the pipeline.
-
-- **Likely cause:** Drift between device and repository.
-- **Fix:** Detect drift and import or revert.
-
-## Pipeline blocked by scanner noise.
-
-- **Likely cause:** Threshold too strict for unfixable findings.
-- **Fix:** Use risk-based thresholds and documented exceptions.
-
-## SOAR playbook fails silently.
-
-- **Likely cause:** No error handling or alerting.
-- **Fix:** Add error branches and alert on failure.
-
+The troubleshooting table for this lab is in lesson 4.2 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd17).

@@ -1,7 +1,3 @@
-# Checklist · SD11 · How the SOC Uses Incident Handling and Response Tools
+# Verification checklist
 
-- [ ] Every lifecycle step has a tool and an owner.
-- [ ] Containment can run outside business hours.
-- [ ] Forensic collection comes before re-imaging.
-- [ ] Gaps have owners and dates.
-- [ ] New detections are tested.
+The verification checklist for this lab is in lesson 3.1 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd11).

@@ -6,41 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Write an AI and post-quantum design policy for one organization and map each risk to a control.
+Staff paste company data into public chat assistants. The company also runs an internal assistant that can call internal APIs, and it must keep customer records confidential for 10 years. Write a design policy that covers AI use and the risk that encrypted data captured today could be decrypted later.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Staff use public chat assistants.
-- One internal assistant with API access.
-- Data retention of 10 years for customer records.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 2.3 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd10).
 
-## Design steps
-
-1. List AI use cases and the data class each touches.
-2. Define approved tools and enforcement points.
-3. Design permission scoping and confirmation for the internal assistant.
-4. List prompt injection paths and the control for each.
-5. Inventory public-key crypto protecting long-lived data.
-6. Draft the post-quantum migration order.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
-- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-- [FIPS 203 Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM)](https://csrc.nist.gov/pubs/fips/203/final)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

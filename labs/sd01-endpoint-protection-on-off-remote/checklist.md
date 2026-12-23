@@ -1,7 +1,3 @@
-# Checklist · SD01 · Endpoint Protection On, Off and Remote Networks
+# Verification checklist
 
-- [ ] Every control in the design has a location (device, network, cloud).
-- [ ] Public Wi-Fi scenario still has malware, DNS and access protection.
-- [ ] Contractor devices never receive network-level access.
-- [ ] Posture is evaluated during the session, not only at login.
-- [ ] Endpoint telemetry reaches the SOC from any network.
+The verification checklist for this lab is in lesson 1.1a of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd01).

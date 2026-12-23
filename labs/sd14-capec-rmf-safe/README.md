@@ -6,42 +6,15 @@ Video series: [SDSI 300-745 playlist](https://www.youtube.com/playlist?list=PLKe
 
 > This is a design exercise. Use paper, a whiteboard or a diagram tool. If you test anything, use a lab or virtual environment, never production.
 
-## Goal
+## Scenario
 
-Apply CAPEC, RMF and SAFE to one planned system and produce a control list.
+A company is planning a customer portal in the cloud. It will store personal data, and administrators will reach it from the corporate network. Nothing has been built yet. Use MITRE CAPEC, the NIST Risk Management Framework and Cisco SAFE to decide which controls the design needs.
 
-![Design view](topology.svg)
+![Lab topology](topology.svg)
 
-## Requirements
+## Full lab
 
-- Planned customer portal in the cloud.
-- Stores personal data.
-- Admin access from the corporate network.
+The goal, prerequisites, task list, step-by-step solution, verification checklist and troubleshooting table for this lab are in lesson 3.4 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd14).
 
-## Design steps
-
-1. Categorize the system by impact.
-2. List components and CAPEC patterns for each.
-3. Select controls per pattern.
-4. Check coverage across SAFE places and secure domains.
-5. Plan assessment and authorization.
-6. Define monitoring metrics.
-
-## Deliverables
-
-- One diagram of your final design.
-- A short decision record: each choice and the requirement it answers.
-- The completed [checklist](checklist.md).
-
-Stuck or seeing odd results? See [troubleshooting](troubleshooting.md).
-
-## References
-
-- [MITRE CAPEC](https://capec.mitre.org/)
-- [NIST SP 800-37r2 Risk Management Framework](https://csrc.nist.gov/pubs/sp/800/37/r2/final)
-- [Cisco Security Design Zone (SAFE)](https://www.cisco.com/c/en/us/solutions/enterprise/design-zone-security/index.html)
-- [MITRE ATT&CK](https://attack.mitre.org/)
-
-Worked answers, a full design scenario and self-check questions for this objective are in the [SDSI Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/).
-
-*Independent training by Hexward Labs. Not affiliated with or endorsed by Cisco.*
+---
+*Independent training by Hexward Labs; not affiliated with or endorsed by Cisco Systems.*

@@ -1,19 +1,3 @@
-# Troubleshooting · SD11 · How the SOC Uses Incident Handling and Response Tools
+# Troubleshooting
 
-Common problems when this design is built, with the usual cause and fix.
-
-## Alerts reach the SIEM but nobody acts at night.
-
-- **Likely cause:** No on-call or automated containment.
-- **Fix:** Add on-call rotation and automate first containment steps.
-
-## Investigations stall for missing identity data.
-
-- **Likely cause:** Identity provider logs are not ingested.
-- **Fix:** Ingest identity logs and link users to hosts.
-
-## Same incident repeats a month later.
-
-- **Likely cause:** Post-incident actions were not tracked.
-- **Fix:** Track lessons-learned actions to closure.
-
+The troubleshooting table for this lab is in lesson 3.1 of the [SDSI 300-745 Design Study Pack](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=lab&utm_campaign=sdsi-pack-sd11).
